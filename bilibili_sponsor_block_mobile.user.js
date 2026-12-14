@@ -7,7 +7,7 @@
 // @match        *://m.bilibili.com/video/*
 // @grant        GM_xmlhttpRequest
 // @grant        GM_addStyle
-// @connect      bsbsb.top
+// @connect      bsb.prts.cc
 // @run-at       document-idle
 // @license      AGPL-3.0
 // ==/UserScript==
@@ -25,7 +25,7 @@ See LICENSE file in repository root for full license text.
 (function () {
     'use strict';
 
-    const API_BASE = "https://bsbsb.top/api/skipSegments";
+    const API_BASE = "https://bsb.prts.cc/api/skipSegments";
     const EXT_VERSION = "0.12.1";
     const LOG_TAG = "[BSB-Mobile]";
 
